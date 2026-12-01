@@ -710,11 +710,11 @@ Total: 8</pre>
               <p class="muted">Para diseñar las diapositivas, grabar nuestras propias voces (sin voz IA) y exportar el vídeo en <code>.mp4</code> 720p.</p>
             </div>
             <div class="card left-teal">
-              <h3>IA (Google Antigravity / Gemini)</h3>
-              <p class="muted">Apoyo para organizar el guion, diseñar las diapositivas y preparar ejercicios de repaso para la defensa.</p>
+              <h3>IA de apoyo (Gemini)</h3>
+              <p class="muted">Consulta de dudas, revisión de la redacción del guion y preguntas de repaso para practicar la defensa (código probado por nosotros).</p>
             </div>
           </div>
-          <div class="banner" style="text-align:center;">¡Gracias por vuestra atención! · Manuel Alonso Bono Torres y Marcos Carmona Cáceres (1º DAM)<br>Nos vemos en la actividad de 5 minutos en clase.</div>
+          <div class="banner" style="text-align:center;">UD06 · Programación modular · Bloque 8: Sobrecarga<br><span style="font-weight:400; color:#cbd5e1;">Manuel Alonso Bono Torres y Marcos Carmona Cáceres · 1º DAM</span></div>
         </div>
         <div class="slide-footer"><span>UD06 · Bloque 8: Sobrecarga | 1º DAM · Manuel Alonso Bono Torres y Marcos Carmona Cáceres</span><strong>10 / 10</strong></div>
       </section>
@@ -753,7 +753,7 @@ const NOTES = [
   "[MARCOS · ~1:05]\nDos errores típicos que NO compilan porque NO son sobrecarga:\n1) ErrorRetorno.java: int doble(int n) y double doble(int n). Cambiar solo el retorno da error: method doble(int) is already defined.\n2) ErrorNombreParam.java: doble(int a) y doble(int b). Cambiar solo el nombre de la variable tampoco sirve: para Java ambos son doble(int) y vuelve a dar el mismo error. Tampoco vale cambiar solo public o static.",
   "[MARCOS · ~1:05]\nEl operador + ya viene sobrecargado en Java: número + número suma; si aparece un String, junta texto. Y Java evalúa de izquierda a derecha.\nPor eso en OperadorMas.java, \"Total: \" + 5 + 3 imprime \"Total: 53\" (sí compila, pero hace algo distinto de lo que parece). En cambio 5 + 3 + \" euros\" suma primero e imprime \"8 euros\". Con paréntesis \"Total: \" + (5 + 3) ya imprime \"Total: 8\".",
   "[MARCOS · ~0:40]\nResumen en 4 ideas: 1) Mismo nombre con distinto número, tipo u orden de parámetros. 2) El compilador busca exacta, luego conversión automática (int a double), o da error. 3) Cambiar solo retorno, nombre de parámetro o public/static NO es sobrecarga. 4) Con +, evalúa de izquierda a derecha y usa paréntesis si quieres sumar tras texto.",
-  "[MARCOS · ~0:40]\nHerramientas usadas: NetBeans y Java para probar y verificar todo el código; Tema 4 oficial y Boletín 5; PowerPoint/HTML y OBS para montar diapositivas y grabar nuestras voces reales en .mp4; e IA (Google Antigravity) como apoyo de estructura y repaso para la defensa.\nMuchas gracias y nos vemos en la actividad en clase."
+  "[MARCOS · ~0:40]\nHerramientas usadas: NetBeans y Java para probar y verificar todo el código; Tema 4 oficial y Boletín 5; PowerPoint/HTML y OBS para montar diapositivas y grabar nuestras voces reales en .mp4; y Gemini como IA de apoyo para consultar dudas, revisar el guion y practicar preguntas de repaso.\nCon esto concluimos la exposición del Bloque 8 sobre sobrecarga en Java."
 ];
 
 const slides = Array.from(document.querySelectorAll('.slide'));

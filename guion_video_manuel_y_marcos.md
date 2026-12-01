@@ -80,8 +80,8 @@
 
 ### Diapositiva 10 · Herramientas utilizadas y cierre (`8:20 – 9:00` · 40 s)
 > *«Por último, estas son las herramientas que hemos usado para preparar el trabajo:  
-> Hemos usado **NetBeans y Java** para escribir, compilar y comprobar cada ejemplo; el **Tema 4 oficial de MEDAC y el Boletín 5** como guía teórica; **PowerPoint, HTML y OBS Studio** para diseñar las diapositivas, grabar nuestras propias voces sin IA y exportar el vídeo en `.mp4`; y la **IA de Google Antigravity** como apoyo para organizar el guion y preparar ejercicios de repaso para la defensa.  
-> Muchas gracias por vuestra atención, y nos vemos en clase con la actividad de cinco minutos.»*
+> Hemos usado **NetBeans y Java** para escribir, compilar y comprobar cada ejemplo; el **Tema 4 oficial de MEDAC y el Boletín 5** como guía teórica; **PowerPoint, HTML y OBS Studio** para montar las diapositivas, grabar nuestras propias voces sin IA y exportar el vídeo en `.mp4`; y **Gemini** como IA de apoyo para consultar dudas, revisar la redacción del guion y practicar preguntas de repaso para la defensa.  
+> Con esto concluimos la exposición del Bloque 8 sobre sobrecarga en Java.»*
 
 ---
 
